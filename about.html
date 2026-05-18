@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Hasan Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg-animation"></div>
+
+<nav>
+
+<h1 class="logo">HΛSAN</h1>
+  <ul>
+
+    <li><a href="index.html">Home</a></li>
+
+    <li><a href="about.html">About</a></li>
+
+    <li><a href="projects.html">Projects</a></li>
+
+    <li><a href="contact.html">Contact</a></li>
+
+  </ul>
+
+</nav>
+<!-- ABOUT SECTION ONLY -->
+
+<section class="about">
+  <div class="about-box">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate web developer focused on building responsive, modern, and interactive websites.
+      I enjoy creating clean UI designs with smooth effects and user-friendly experiences.
+      I am continuously improving my skills through real projects and practice.
+    </p>
+
+    <div class="extra">
+      <h3>Hobbies</h3>
+      <ul>
+        <li>Coding & Building Websites</li>
+        <li>Exploring UI/UX Design</li>
+        <li>Learning New Technologies</li>
+        <li>Watching Tech Tutorials</li>
+      </ul>
+
+       <div class="extra">
+      <h3>Personal Info</h3>
+      <ul>
+        <li>Passionate about learning new technologies</li>
+        <li>Focused on self-improvement and consistency</li>
+        <li>Enjoy working on real-world projects</li>
+        <li>Goal-oriented and hardworking mindset</li>
+      </ul>
+
+      <h3>Education</h3>
+      <ul>
+        <li>Currently learning Web Development</li>
+        <li>HTML, CSS, JavaScript practice projects</li>
+        <li>Improving frontend development skills daily</li>
+      </ul>
+
+      <h3>Interests</h3>
+      <ul>
+        <li>Frontend Development</li>
+        <li>Responsive Web Design</li>
+        <li>Animation & UI Effects</li>
+        <li>Freelancing & Remote Work</li>
+      </ul>
+
+  <h3>Goals</h3>
+      <ul>
+        <li>Become a professional web developer</li>
+        <li>Work on international freelance projects</li>
+        <li>Build modern and creative web apps</li>
+        <li>Improve UI/UX design skills</li>
+      </ul>
+
+    </div>
+  </div>
+</section>
+
+<style>
+body{
+  margin:0;
+  padding:0;
+  font-family:Arial, sans-serif;
+  background:#0f172a;
+  color:#fff;
+}
+
+.about{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.about-box{
+  max-width:800px;
+  background:rgba(255,255,255,0.05);
+  padding:40px;
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter:blur(10px);
+  animation:fadeIn 1.5s ease;
+  transition:0.3s;
+}
+
+.about-box:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 25px rgba(56,189,248,0.3);
+}
+
+.about-box h2{
+  color:#38bdf8;
+  margin-bottom:15px;
+}
+
+.about-box p{
+  color:#cbd5e1;
+  line-height:1.7;
+  margin-bottom:20px;
+}
+
+.extra h3{
+  color:#38bdf8;
+  margin-top:15px;
+}
+
+.extra ul{
+  list-style:none;
+  padding:0;
+  margin:10px 0;
+}
+
+.extra ul li{
+  background:rgba(255,255,255,0.06);
+  margin:8px 0;
+  padding:10px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.extra ul li:hover{
+  transform:translateX(10px);
+  box-shadow:0 0 10px rgba(56,189,248,0.2);
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px)}
+  to{opacity:1; transform:translateY(0)}
+}
+</style>
+
+
+</body>
+</html>

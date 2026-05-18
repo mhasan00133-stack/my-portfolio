@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Hasan Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND ANIMATION -->
+  <div class="bg-animation"></div>
+
+  <!-- NAVBAR -->
+  <nav>
+
+    <h1 class="logo">HΛSAN</h1>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+  </nav>
+<!-- CONTACT SECTION ONLY -->
+
+<section class="contact">
+  <div class="contact-box">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out for collaborations or projects.</p>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<style>
+body{
+  margin:0;
+  padding:0;
+  font-family:Arial, sans-serif;
+  background:#0f172a;
+  color:#fff;
+}
+
+.contact{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.contact-box{
+  width:100%;
+  max-width:700px;
+  background:rgba(255,255,255,0.05);
+  padding:40px;
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter:blur(10px);
+  animation:fadeIn 1.5s ease;
+  transition:0.3s;
+}
+
+.contact-box:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 25px rgba(56,189,248,0.3);
+}
+
+.contact-box h2{
+  color:#38bdf8;
+  margin-bottom:10px;
+}
+
+.contact-box p{
+  color:#cbd5e1;
+  margin-bottom:20px;
+}
+
+.contact-form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  outline:none;
+  background:rgba(255,255,255,0.08);
+  color:#fff;
+  transition:0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+  box-shadow:0 0 10px #38bdf8;
+  transform:scale(1.02);
+}
+
+.contact-form button{
+  padding:12px;
+  border:none;
+  border-radius:30px;
+  background:#38bdf8;
+  color:#000;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.contact-form button:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 20px #38bdf8;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px)}
+  to{opacity:1; transform:translateY(0)}
+}
+</style>
+
+
+      <div class="card-grid">
+
+        <div class="info-card">
+          <h3>📞 Phone</h3>
+          <p>+92 3408765743</p>
+        </div>
+
+        <div class="info-card">
+          <h3>📧 Email</h3>
+          <p>mhasan00133@gmail.com</p>
+        </div>
+
+        <div class="info-card">
+          <h3>📍 Location</h3>
+          <p>Karachi, Pakistan</p>
+        </div>
+
+        <div class="info-card">
+          <h3>💻 Skills</h3>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="info-card">
+          <h3>🌐 Social</h3>
+          <p>GitHub | Instagram |</p>
+        </div>
+
+        <div class="info-card">
+          <h3>⚡ Availability</h3>
+          <p>Available for Freelance</p>
+        </div>
+
+        <div class="info-card">
+          <h3>📊 Experience</h3>
+          <p>Frontend Projects</p>
+        </div>
+
+        <div class="info-card">
+          <h3>🎓 Education</h3>
+          <p>intermediate</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <p>© 2026 Hasan Portfolio | Designed with ❤️</p>
+
+  </footer>
+
+</body>
+</html>
